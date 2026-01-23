@@ -116,6 +116,49 @@ class CollegeDB:
         # 1. Upsert to MASTER
         self.client.upsert(collection_name="colleges_master", points=[point])
         
+        # --- NEW: SECTIONAL COLLECTIONS (Overview, Placements, etc.) ---
+        # Fetch existing collections ONCE here to use for all checks
+        existing_collections = {c.name for c in self.client.get_collections().collections}
+        
+        # Define the 5 specific collections requested
+        sectional_map = {
+            "colleges_overview": {"overview": college_data.get("overview", {})},
+            "colleges_courses_fees": {"courses_and_fees": college_data.get("courses_and_fees", {})},
+            "colleges_placements": {"placements": college_data.get("placements", {})},
+            "colleges_facilities": {"facilities": college_data.get("facilities", [])},
+            "colleges_rankings": {"rankings": college_data.get("rankings", [])}
+        }
+        
+        for section_col, section_data in sectional_map.items():
+            # Create Section-Only Payload
+            section_payload = {
+                "university_name": name,
+                "scraped_at": college_data.get("scraped_at"),
+                **section_data
+            }
+            # Create Point
+            sec_point = models.PointStruct(id=point_id, vector=vector, payload=section_payload)
+            
+            # Ensure Collection Exists
+            if section_col not in existing_collections:
+                print(f"🆕 Creating sectional collection: {section_col}")
+                try:
+                    self.client.create_collection(
+                        collection_name=section_col,
+                        vectors_config=models.VectorParams(size=384, distance=models.Distance.COSINE)
+                    )
+                    self.client.create_payload_index(
+                        collection_name=section_col, field_name="university_name",
+                        field_schema=models.TextIndexParams(type="text", tokenizer=models.TokenizerType.WORD, lowercase=True)
+                    )
+                    existing_collections.add(section_col)
+                except Exception as e:
+                     if "already exists" not in str(e).lower(): print(f"⚠️ Creation failed for {section_col}: {e}")
+            
+            # Upsert
+            print(f"   💾 Sectional Save: {section_col}")
+            self.client.upsert(collection_name=section_col, points=[sec_point])
+
         # 2. Upsert to Dynamic Category Collections based on Content
         courses = college_data.get("courses_and_fees", {}) 
         if not courses and college_data.get("courses"):
@@ -123,8 +166,7 @@ class CollegeDB:
              
         import re
         
-        # Fetch existing collections ONCE to avoid redundant Create calls
-        existing_collections = {c.name for c in self.client.get_collections().collections}
+
         
         # Normalization Map to prevent duplicates like b_tech vs btech
         # We group similar degrees into one collection
