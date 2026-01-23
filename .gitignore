@@ -1,0 +1,28 @@
+# Python / Virtual Env
+venv/
+venv*/
+.venv
+__pycache__/
+*.pyc
+
+# Environment Variables (Secrets)
+.env
+
+# Qdrant Data Storage (Do NOT commit vector DB binaries)
+qdrant_storage/
+snapshots/
+
+# Logs and Debug Output
+debug_output.txt
+*.log
+
+# Scraped Data (Optional - usually better to keep data separate from code)
+# Uncomment these if you want to commit the initial seed data
+# data.json
+# universities.json
+
+# OS System Files
+.DS_Store
+Thumbs.db
+
+

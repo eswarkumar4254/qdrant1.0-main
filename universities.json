@@ -1,0 +1,324 @@
+[
+  {
+    "id": 1,
+    "name": "Indian Institute of Technology Bombay (IIT Bombay)",
+    "location": "Mumbai, Maharashtra",
+    "type": "Government",
+    "website": "https://www.iitb.ac.in"
+  },
+  {
+    "id": 2,
+    "name": "Indian Institute of Technology Delhi (IIT Delhi)",
+    "location": "New Delhi, Delhi",
+    "type": "Government",
+    "website": "https://www.iitd.ac.in"
+  },
+  {
+    "id": 3,
+    "name": "Indian Institute of Technology Madras (IIT Madras)",
+    "location": "Chennai, Tamil Nadu",
+    "type": "Government",
+    "website": "https://www.iitm.ac.in"
+  },
+  {
+    "id": 4,
+    "name": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+    "location": "Kanpur, Uttar Pradesh",
+    "type": "Government",
+    "website": "https://www.iitk.ac.in"
+  },
+  {
+    "id": 5,
+    "name": "Indian Institute of Technology Kharagpur (IIT Kharagpur)",
+    "location": "Kharagpur, West Bengal",
+    "type": "Government",
+    "website": "https://www.iitkgp.ac.in"
+  },
+  {
+    "id": 6,
+    "name": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+    "location": "Roorkee, Uttarakhand",
+    "type": "Government",
+    "website": "https://www.iitr.ac.in"
+  },
+  {
+    "id": 7,
+    "name": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+    "location": "Guwahati, Assam",
+    "type": "Government",
+    "website": "https://www.iitg.ac.in"
+  },
+  {
+    "id": 8,
+    "name": "Indian Institute of Technology Hyderabad (IIT Hyderabad)",
+    "location": "Hyderabad, Telangana",
+    "type": "Government",
+    "website": "https://www.iith.ac.in"
+  },
+  {
+    "id": 9,
+    "name": "National Institute of Technology Trichy (NIT Trichy)",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "type": "Government",
+    "website": "https://www.nitt.edu"
+  },
+  {
+    "id": 10,
+    "name": "National Institute of Technology Warangal (NIT Warangal)",
+    "location": "Warangal, Telangana",
+    "type": "Government",
+    "website": "https://www.nitw.ac.in"
+  },
+  {
+    "id": 11,
+    "name": "National Institute of Technology Surathkal (NIT Karnataka)",
+    "location": "Surathkal, Karnataka",
+    "type": "Government",
+    "website": "https://www.nitk.ac.in"
+  },
+  {
+    "id": 12,
+    "name": "National Institute of Technology Rourkela (NIT Rourkela)",
+    "location": "Rourkela, Odisha",
+    "type": "Government",
+    "website": "https://www.nitrkl.ac.in"
+  },
+  {
+    "id": 13,
+    "name": "Indian Institute of Information Technology Hyderabad (IIIT Hyderabad)",
+    "location": "Hyderabad, Telangana",
+    "type": "Government",
+    "website": "https://www.iiit.ac.in"
+  },
+  {
+    "id": 14,
+    "name": "Birla Institute of Technology and Science Pilani (BITS Pilani)",
+    "location": "Pilani, Rajasthan",
+    "type": "Private",
+    "website": "https://www.bits-pilani.ac.in"
+  },
+  {
+    "id": 15,
+    "name": "Vellore Institute of Technology (VIT Vellore)",
+    "location": "Vellore, Tamil Nadu",
+    "type": "Private",
+    "website": "https://vit.ac.in"
+  },
+  {
+    "id": 16,
+    "name": "Manipal Institute of Technology (MIT Manipal)",
+    "location": "Manipal, Karnataka",
+    "type": "Private",
+    "website": "https://manipal.edu/mit.html"
+  },
+  {
+    "id": 17,
+    "name": "Anna University",
+    "location": "Chennai, Tamil Nadu",
+    "type": "Government",
+    "website": "https://www.annauniv.edu"
+  },
+  {
+    "id": 18,
+    "name": "Delhi Technological University (DTU)",
+    "location": "New Delhi, Delhi",
+    "type": "Government",
+    "website": "https://www.dtu.ac.in"
+  },
+  {
+    "id": 19,
+    "name": "Jadavpur University",
+    "location": "Kolkata, West Bengal",
+    "type": "Government",
+    "website": "https://www.jadavpuruniversity.in"
+  },
+  {
+    "id": 20,
+    "name": "SRM Institute of Science and Technology",
+    "location": "Chennai, Tamil Nadu",
+    "type": "Private",
+    "website": "https://www.srmist.edu.in"
+  },
+  {
+    "id": 21,
+    "name": "Amity University",
+    "location": "Noida, Uttar Pradesh",
+    "type": "Private",
+    "website": "https://www.amity.edu"
+  },
+  {
+    "id": 22,
+    "name": "Jamia Millia Islamia",
+    "location": "New Delhi, Delhi",
+    "type": "Government",
+    "website": "https://www.jmi.ac.in"
+  },
+  {
+    "id": 23,
+    "name": "Aligarh Muslim University",
+    "location": "Aligarh, Uttar Pradesh",
+    "type": "Government",
+    "website": "https://www.amu.ac.in"
+  },
+  {
+    "id": 24,
+    "name": "University of Delhi",
+    "location": "New Delhi, Delhi",
+    "type": "Government",
+    "website": "https://www.du.ac.in"
+  },
+  {
+    "id": 25,
+    "name": "University of Mumbai",
+    "location": "Mumbai, Maharashtra",
+    "type": "Government",
+    "website": "https://www.mu.ac.in"
+  },
+  {
+    "id": 26,
+    "name": "Pune University (SPPU)",
+    "location": "Pune, Maharashtra",
+    "type": "Government",
+    "website": "https://www.unipune.ac.in"
+  },
+  {
+    "id": 27,
+    "name": "Bangalore University",
+    "location": "Bangalore, Karnataka",
+    "type": "Government",
+    "website": "https://www.bangaloreuniversity.ac.in"
+  },
+  {
+    "id": 28,
+    "name": "Osmania University",
+    "location": "Hyderabad, Telangana",
+    "type": "Government",
+    "website": "https://www.osmania.ac.in"
+  },
+  {
+    "id": 29,
+    "name": "Jawaharlal Nehru University (JNU)",
+    "location": "New Delhi, Delhi",
+    "type": "Government",
+    "website": "https://www.jnu.ac.in"
+  },
+  {
+    "id": 30,
+    "name": "Banaras Hindu University (BHU)",
+    "location": "Varanasi, Uttar Pradesh",
+    "type": "Government",
+    "website": "https://www.bhu.ac.in"
+  },
+  {
+    "id": 31,
+    "name": "Lovely Professional University (LPU)",
+    "location": "Phagwara, Punjab",
+    "type": "Private",
+    "website": "https://www.lpu.in"
+  },
+  {
+    "id": 32,
+    "name": "Chandigarh University",
+    "location": "Mohali, Punjab",
+    "type": "Private",
+    "website": "https://www.cuchd.in"
+  },
+  {
+    "id": 33,
+    "name": "Christ University",
+    "location": "Bangalore, Karnataka",
+    "type": "Private",
+    "website": "https://www.christuniversity.in"
+  },
+  {
+    "id": 34,
+    "name": "Symbiosis International University",
+    "location": "Pune, Maharashtra",
+    "type": "Private",
+    "website": "https://www.siu.edu.in"
+  },
+  {
+    "id": 35,
+    "name": "Kalinga Institute of Industrial Technology (KIIT)",
+    "location": "Bhubaneswar, Odisha",
+    "type": "Private",
+    "website": "https://www.kiit.ac.in"
+  },
+  {
+    "id": 36,
+    "name": "Vignan's Foundation for Science, Technology & Research (VFSTR)",
+    "location": "Guntur, Andhra Pradesh",
+    "type": "Private",
+    "website": "https://www.vignan.ac.in"
+  },
+  {
+    "id": 37,
+    "name": "Koneru Lakshmaiah Education Foundation (KL University)",
+    "location": "Guntur, Andhra Pradesh",
+    "type": "Private",
+    "website": "https://www.kluniversity.in"
+  },
+  {
+    "id": 37,
+    "name": "Vellore Institute of Technology (VIT Vellore)",
+    "location": "Vellore, Tamil Nadu",
+    "type": "Private",
+    "website": "https://www.vit.ac.in"
+  },
+  {
+    "id": 38,
+    "name": "Shiv Nadar University",
+    "location": "Greater Noida, Uttar Pradesh",
+    "type": "Private",
+    "website": "https://www.snu.edu.in"
+  },
+  {
+    "id": 39,
+    "name": "Ashoka University",
+    "location": "Sonipat, Haryana",
+    "type": "Private",
+    "website": "https://www.ashoka.edu.in"
+  },
+  {
+    "id": 40,
+    "name": "Indian Institute of Science Education and Research Pune (IISER Pune)",
+    "location": "Pune, Maharashtra",
+    "type": "Government",
+    "website": "https://www.iiserpune.ac.in"
+  },
+  {
+    "id": 41,
+    "name": "Vellore Institute of Technology (VIT AP)",
+    "location": "Guntur, Andhra Pradesh",
+    "type": "Private",
+    "website": "https://www.vitap.ac.in"
+  },
+  {
+    "id": 42,
+    "name": "Indian Institute of Technology Bhubaneswar (IIT Bhubaneswar)",
+    "location": "Bhubaneswar, Odisha",
+    "type": "Government",
+    "website": "https://www.iitbbs.ac.in"
+  },
+  {
+    "id": 43,
+    "name": "SRM Institute of Science and Technology",
+    "location": "Guntur, Andhra Pradesh",
+    "type": "Private",
+    "website": "https://www.srmist.edu.in"
+  },
+  {
+    "id": 44,
+    "name": "Indian Institute of Technology Hyderabad (IIT Hyderabad)",
+    "location": "Hyderabad, Telangana",
+    "type": "Government",
+    "website": "https://www.iith.ac.in"
+  },
+  {
+    "id": 45,
+    "name": "Manipal Institute of Technology (MIT Manipal)",
+    "location": "Manipal, Karnataka",
+    "type": "Private",
+    "website": "https://www.mit.ac.in"
+  }
+]
